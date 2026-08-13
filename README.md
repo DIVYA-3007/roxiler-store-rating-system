@@ -258,6 +258,21 @@ npm run dev:frontend  # In terminal 2
 - **Store Owner Dashboard**: Store metric header card and table detailing raters' name, email, address, and submitted rating.
 
 ---
+## 📸 Application Screenshots
+
+### 👨‍💼 Admin Dashboard
+
+![Admin Dashboard](./screenshots/admin-dashboard.png)
+
+### 👤 Normal User — Store Listings
+
+![Normal User Store Listings](./screenshots/user-store-listings.png)
+
+### 🏪 Store Owner Dashboard
+
+![Store Owner Dashboard](./screenshots/owner-dashboard.png)
+
+---
 
 ## 🔮 Future Improvements
 
